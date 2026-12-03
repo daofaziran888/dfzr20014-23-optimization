@@ -564,18 +564,26 @@ class ReturnGoodsInput(Intake):
         default=None,
     )
     field_5: str | None = Field(
-        alias='登记编号',
+        alias='原票数量',
         default=None,
     )
     field_6: str | None = Field(
-        alias='负责人',
+        alias='换货件数',
         default=None,
     )
     field_7: str | None = Field(
-        alias='生效版本',
+        alias='登记编号',
         default=None,
     )
     field_8: str | None = Field(
+        alias='负责人',
+        default=None,
+    )
+    field_9: str | None = Field(
+        alias='生效版本',
+        default=None,
+    )
+    field_10: str | None = Field(
         alias='备注说明',
         default=None,
     )
